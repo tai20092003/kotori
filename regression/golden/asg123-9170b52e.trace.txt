@@ -1,0 +1,38 @@
+D/UndispatchedCoroutine: regression:asg123-9170b52e.jpg pipeline: original path (800x6655, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Probe inconclusive (best 'ja' scored 3); leaving the script open
+D/SimplePageReader: Region probe over 6 region(s): ko=2, ja=3, zh=1, en=101
+D/SimplePageReader: Read 10 lettering region(s) from 43 line(s) as 'en'
+D/SimplePageReader:   region Rect(315, 144 - 588, 213): HM? IT ENDED SO / QUICKLY?
+D/SimplePageReader:   region Rect(219, 1364 - 621, 1432): IT SHOULD HAVE JUST / BEEN A PROBING BATTLE.
+D/SimplePageReader:   region Rect(44, 1704 - 534, 1850): LOOK AT THE POINT / CHANGES... Y-CoUNTRY KILLED / 30 HIGH-TIER THIRD-RANKS OF / THEIR OPPONENTS...
+D/SimplePageReader:   region Rect(64, 2145 - 391, 2597): NATIONAL WAR POINTS / LEADERBOARO / Y-COUNTRY: 27 MILUON / HUAXIG: 237 MILION / RCOUNTRY:L6 MILLION / DNY LO0 MILLION / LCOUNTRSY:990,000 / KCOUNTRSKB 0
+D/SimplePageReader:   region Rect(248, 2985 - 676, 3171): R-cOUNTRY / AND L-COUNTRY / TOGETHER KILLED 29 / HIGH-TIER THIRD-RANKS OF / Y-cOUNTRY..
+D/SimplePageReader:   region Rect(301, 3418 - 782, 3680): Y-cOUNTRY'S / STRENGTH IS STILL TOO / FORMIDABLE. EVEN THOUGH / R-COUNTRY AND LCOUNTRY / JOINED FORCES FOR A SNEAK / ATTACK, THEY DIDN'T GAIN AN / ADVANTAGE!
+D/SimplePageReader:   region Rect(22, 4530 - 554, 4673): TO AVOID LETTING OTHER / COUNTRIES PICK UP THE SCRAPS, / BOTH SIDES CHOSE TO RETREAT / QUICKLY..
+D/SimplePageReader:   region Rect(46, 5182 - 458, 5288): CAPTAIN, THEN ISN'T / OUR BEST COOPERATION / PARTNER RIGHT NOW DNY?
+D/SimplePageReader:   region Rect(406, 5401 - 763, 5587): CORRECT, RIGHT NOW / DNY SHOULD BE THE / ONLY ONE WHO HASN'T / COOPERATED WITH / ANYONE.
+D/SimplePageReader:   region Rect(229, 6281 - 639, 6387): DNY'S STRENGTH ISN'T / TOO BAD, AND THEY POSE / NO THREAT TO US!
+D/UndispatchedCoroutine: This series reads as 'en' (651 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=64, top=2145, right=391, bottom=2597, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: NATIONAL WAR POINTS
+D/UndispatchedCoroutine: LEADERBOARO
+D/UndispatchedCoroutine: Y-COUNTRY: 27 MILUON
+D/UndispatchedCoroutine: HUAXIG: 237 MILION
+D/UndispatchedCoroutine: RCOUNTRY:L6 MILLION
+D/UndispatchedCoroutine: DNY LO0 MILLION
+D/UndispatchedCoroutine: LCOUNTRSY:990,000
+D/UndispatchedCoroutine: KCOUNTRSKB 0
+D/PageTranslator: Merged 18 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(219, 1364 - 621, 1432): best containment 11%
+D/PageTranslator: No balloon for Rect(301, 3418 - 782, 3680): best containment 67%
+D/PageTranslator: Grouped 9 region(s) by balloon
+D/UndispatchedCoroutine: regression:asg123-9170b52e.jpg rendering 9/9 translated bubbles
+D/BubbleRenderer: Simple: Rect(301, 3418 - 782, 3680) textBlock=true vertical=false lines=7 bounds=Rect(319, 3428 - 764, 3670)
+D/BubbleRenderer: Simple: Rect(248, 2985 - 676, 3171) textBlock=true vertical=false lines=5 bounds=Rect(264, 2992 - 660, 3164)
+D/BubbleRenderer: Simple: Rect(22, 4530 - 554, 4673) textBlock=true vertical=false lines=4 bounds=Rect(42, 4535 - 534, 4668)
+D/BubbleRenderer: Simple: Rect(44, 1704 - 534, 1850) textBlock=true vertical=false lines=4 bounds=Rect(62, 1709 - 516, 1845)
+D/BubbleRenderer: Simple: Rect(406, 5401 - 763, 5587) textBlock=true vertical=false lines=5 bounds=Rect(419, 5408 - 750, 5580)
+D/BubbleRenderer: Simple: Rect(46, 5182 - 458, 5288) textBlock=true vertical=false lines=3 bounds=Rect(61, 5186 - 443, 5284)
+D/BubbleRenderer: Simple: Rect(229, 6281 - 639, 6387) textBlock=true vertical=false lines=3 bounds=Rect(244, 6285 - 624, 6383)
+D/BubbleRenderer: Simple: Rect(219, 1364 - 621, 1432) textBlock=true vertical=false lines=2 bounds=Rect(234, 1368 - 606, 1428)
+D/BubbleRenderer: Simple: Rect(315, 144 - 588, 213) textBlock=true vertical=false lines=2 bounds=Rect(325, 148 - 578, 209)

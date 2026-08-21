@@ -1,0 +1,50 @@
+D/UndispatchedCoroutine: regression:ch35-192082e0.jpg pipeline: original path (900x16096, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best 'ja' scored 4); leaving the script open
+D/SimplePageReader: Band at 900 (900x1392) read nothing
+D/SimplePageReader: Band at 3600 (900x1392) read nothing
+D/SimplePageReader: Band at 6300 (900x1392) read nothing
+D/SimplePageReader: Band at 12600 (900x1392) read nothing
+D/SimplePageReader: Band at 15300 (900x988) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=2, zh=0, en=89
+D/SimplePageReader: Read 11 lettering region(s) from 41 line(s) as 'en'
+D/SimplePageReader:   region Rect(79, 247 - 819, 489): MY FATHER... / HAS NO INTEREST IN MY / MAGICAL ACHIEVEMENTS / THEMSELVES.
+D/SimplePageReader:   region Rect(50, 2208 - 580, 2419): AS LONG AS I / SERVE MY PURPOSE / FOR THE HOUSE / LIKE THIS,
+D/SimplePageReader:   region Rect(303, 2614 - 807, 2814): THAT'S / ALL IS NEEDED / OF ME...
+D/SimplePageReader:   region Rect(259, 3478 - 640, 3619): SOMEONE / LIKE ME...
+D/SimplePageReader:   region Rect(141, 5276 - 800, 5486): IS JUST.. / A CHESS PIECE FOR / MY HOUSE.
+D/SimplePageReader:   region Rect(135, 8051 - 669, 8358): ..1S THE / VERSION OF YOU / THAT THE HOUSE / SEES REALLY ALL / YOU ARE?
+D/SimplePageReader:   region Rect(76, 9730 - 509, 9942): WHAT ABOUT / THE YOU WHO IS / CONSIDERATE / AND WARM...
+D/SimplePageReader:   region Rect(224, 10143 - 810, 10382): ...TOWARD THE / SERVANTS EVEN IN / SUCH SUFFOCATING / SITUATIONS?
+D/SimplePageReader:   region Rect(127, 11813 - 774, 12101): WHAT ABOUT / THE YOU WHO DEPICTS / SIR ROBAIN'S LOVE / MORE SENSITIVELY / THAN ANYONE?
+D/SimplePageReader:   region Rect(136, 13825 - 652, 14146): WHAT / ABOUT THE / YOU WHo SMILES / WHILE LEARNING / MAGIC..
+D/SimplePageReader:   region Rect(277, 14379 - 789, 14523): ...WITHOUT / REALIZING IT?
+D/UndispatchedCoroutine: This series reads as 'en' (414 chars); remembering it
+D/PageTranslator: Merged 11 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 1 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(79, 247 - 819, 489): best containment 3%
+D/PageTranslator: No balloon for Rect(50, 2208 - 580, 2419): best containment 4%
+D/PageTranslator: No balloon for Rect(303, 2614 - 807, 2814): best containment 5%
+D/PageTranslator: No balloon for Rect(259, 3478 - 640, 3619): best containment 4%
+D/PageTranslator: No balloon for Rect(141, 5276 - 800, 5486): best containment 1%
+D/PageTranslator: No balloon for Rect(135, 8051 - 669, 8358): best containment 3%
+D/PageTranslator: No balloon for Rect(76, 9730 - 509, 9942): best containment 2%
+D/PageTranslator: No balloon for Rect(224, 10143 - 810, 10382): best containment 4%
+D/PageTranslator: No balloon for Rect(127, 11813 - 774, 12101): best containment 2%
+D/PageTranslator: No balloon for Rect(136, 13825 - 652, 14146): best containment 15%
+D/PageTranslator: No balloon for Rect(277, 14379 - 789, 14523): best containment 5%
+D/PageTranslator: Grouped 11 region(s) by balloon
+D/UndispatchedCoroutine: regression:ch35-192082e0.jpg rendering 11/11 translated bubbles
+D/BubbleRenderer: Simple: Rect(127, 11813 - 774, 12101) textBlock=true vertical=false lines=5 bounds=Rect(151, 11824 - 750, 12090)
+D/BubbleRenderer: Simple: Rect(79, 247 - 819, 489) textBlock=true vertical=false lines=4 bounds=Rect(106, 256 - 792, 480)
+D/BubbleRenderer: Simple: Rect(136, 13825 - 652, 14146) textBlock=true vertical=false lines=5 bounds=Rect(155, 13837 - 633, 14134)
+D/BubbleRenderer: Simple: Rect(135, 8051 - 669, 8358) textBlock=true vertical=false lines=5 bounds=Rect(155, 8062 - 649, 8347)
+D/BubbleRenderer: Simple: Rect(224, 10143 - 810, 10382) textBlock=true vertical=false lines=4 bounds=Rect(246, 10152 - 788, 10373)
+D/BubbleRenderer: Simple: Rect(141, 5276 - 800, 5486) textBlock=true vertical=false lines=3 bounds=Rect(165, 5284 - 776, 5478)
+D/BubbleRenderer: Simple: Rect(50, 2208 - 580, 2419) textBlock=true vertical=false lines=4 bounds=Rect(70, 2216 - 560, 2411)
+D/BubbleRenderer: Simple: Rect(303, 2614 - 807, 2814) textBlock=true vertical=false lines=3 bounds=Rect(322, 2621 - 788, 2807)
+D/BubbleRenderer: Simple: Rect(76, 9730 - 509, 9942) textBlock=true vertical=false lines=4 bounds=Rect(92, 9738 - 493, 9934)
+D/BubbleRenderer: Simple: Rect(277, 14379 - 789, 14523) textBlock=true vertical=false lines=2 bounds=Rect(296, 14384 - 770, 14518)
+D/BubbleRenderer: Simple: Rect(259, 3478 - 640, 3619) textBlock=true vertical=false lines=2 bounds=Rect(273, 3483 - 626, 3614)

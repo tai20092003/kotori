@@ -1,0 +1,54 @@
+D/UndispatchedCoroutine: regression:ch35-a28fffa5.jpg pipeline: original path (900x16000, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 1800 (900x1392) read nothing
+D/SimplePageReader: Band at 2700 (900x1392) read nothing
+D/SimplePageReader: Band at 3600 (900x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=4, zh=0, en=70
+D/SimplePageReader: Not one paragraph: Rect(68, 706 - 840, 1187) + Rect(267, 1296 - 632, 1340) — type 191 vs 23, same paper: true
+D/SimplePageReader: Not one paragraph: Rect(68, 706 - 840, 1187) + Rect(267, 1296 - 632, 1340) — type 191 vs 23, same paper: true
+D/SimplePageReader: Read 13 lettering region(s) from 45 line(s) as 'en'
+D/SimplePageReader:   region Rect(37, 687 - 871, 1206): Noble lady) / Reformation / Guide.
+D/SimplePageReader:   region Rect(252, 1292 - 647, 1344): ORIGINAL CORITA ART TEAM PINKSHARK / ADAPTATION SHIN HEEBIN
+D/SimplePageReader:   region Rect(74, 4847 - 462, 5039): TSK, / I COULDNT / SENSE YOU THIS / TIME EITHER..
+D/SimplePageReader:   region Rect(79, 5912 - 591, 6140): THAT'S / BECAUSE I HID / ALL MY MANA AND / PRESENCE.
+D/SimplePageReader:   region Rect(189, 6361 - 812, 6532): HOWEVER, I / CAN FEEL HOW MUCH / YOUVE GROWN.
+D/SimplePageReader:   region Rect(117, 7925 - 783, 8173): DON'T YOU / THINK MAGIC AND / WRITING NOVELS ARE / QUITE SIMILAR?
+D/SimplePageReader:   region Rect(119, 9679 - 575, 9968): YOUR / NOVELS HAVE / VIVID EMOTIONS / AND A DELICATE / TOUCH.
+D/SimplePageReader:   region Rect(291, 10982 - 802, 11208): WHERE THE / CHARACTERS ARE, / WHAT THEY ARE / THINKING...
+D/SimplePageReader:   region Rect(179, 12076 - 720, 12310): YOU ARE / VISUALIZING THOSE / CHARACTERS WITH / PRECISION.
+D/SimplePageReader:   region Rect(44, 12980 - 660, 13127): MAGIC, ESPECIALLY / SEARCH-TYPE MAGIC, IS / EVEN MORE SIMILAR.
+D/SimplePageReader:   region Rect(88, 14115 - 530, 14295): YOU MUST / FIND THE MANA, / OBSERVE IT,
+D/SimplePageReader:   region Rect(442, 14473 - 786, 14581): AND DEFTLY / HANDLE IT.
+D/SimplePageReader:   region Rect(110, 15220 - 790, 15446): YOU ARE / SOMEONE WHO KNOWS / THAT JOY BETTER / THAN ANYONE.
+D/UndispatchedCoroutine: This series reads as 'en' (488 chars); remembering it
+D/PageTranslator: Merged 13 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 3 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(37, 687 - 871, 1206): best containment 4%
+D/PageTranslator: No balloon for Rect(252, 1292 - 647, 1344): best containment 58%
+D/PageTranslator: No balloon for Rect(74, 4847 - 462, 5039): best containment 67%
+D/PageTranslator: No balloon for Rect(79, 5912 - 591, 6140): best containment 17%
+D/PageTranslator: No balloon for Rect(189, 6361 - 812, 6532): best containment 0%
+D/PageTranslator: No balloon for Rect(117, 7925 - 783, 8173): best containment 5%
+D/PageTranslator: No balloon for Rect(119, 9679 - 575, 9968): best containment 5%
+D/PageTranslator: No balloon for Rect(291, 10982 - 802, 11208): best containment 6%
+D/PageTranslator: No balloon for Rect(179, 12076 - 720, 12310): best containment 4%
+D/PageTranslator: No balloon for Rect(88, 14115 - 530, 14295): best containment 43%
+D/PageTranslator: No balloon for Rect(110, 15220 - 790, 15446): best containment 3%
+D/PageTranslator: Grouped 13 region(s) by balloon
+D/UndispatchedCoroutine: regression:ch35-a28fffa5.jpg rendering 13/13 translated bubbles
+D/BubbleRenderer: Simple: Rect(37, 687 - 871, 1206) textBlock=true vertical=false lines=3 bounds=Rect(68, 706 - 840, 1187)
+D/BubbleRenderer: Simple: Rect(117, 7925 - 783, 8173) textBlock=true vertical=false lines=4 bounds=Rect(142, 7934 - 758, 8164)
+D/BubbleRenderer: Simple: Rect(110, 15220 - 790, 15446) textBlock=true vertical=false lines=4 bounds=Rect(135, 15228 - 765, 15438)
+D/BubbleRenderer: Simple: Rect(119, 9679 - 575, 9968) textBlock=true vertical=false lines=5 bounds=Rect(136, 9690 - 558, 9957)
+D/BubbleRenderer: Simple: Rect(179, 12076 - 720, 12310) textBlock=true vertical=false lines=4 bounds=Rect(199, 12085 - 700, 12301)
+D/BubbleRenderer: Simple: Rect(79, 5912 - 591, 6140) textBlock=true vertical=false lines=4 bounds=Rect(98, 5920 - 572, 6132)
+D/BubbleRenderer: Simple: Rect(291, 10982 - 802, 11208) textBlock=true vertical=false lines=4 bounds=Rect(310, 10990 - 783, 11200)
+D/BubbleRenderer: Simple: Rect(189, 6361 - 812, 6532) textBlock=true vertical=false lines=3 bounds=Rect(212, 6367 - 789, 6526)
+D/BubbleRenderer: Simple: Rect(44, 12980 - 660, 13127) textBlock=true vertical=false lines=3 bounds=Rect(67, 12985 - 637, 13122)
+D/BubbleRenderer: Simple: Rect(88, 14115 - 530, 14295) textBlock=true vertical=false lines=3 bounds=Rect(104, 14122 - 514, 14288)
+D/BubbleRenderer: Simple: Rect(74, 4847 - 462, 5039) textBlock=true vertical=false lines=4 bounds=Rect(88, 4854 - 448, 5032)
+D/BubbleRenderer: Simple: Rect(442, 14473 - 786, 14581) textBlock=true vertical=false lines=2 bounds=Rect(455, 14477 - 773, 14577)
+D/BubbleRenderer: Simple: Rect(252, 1292 - 647, 1344) textBlock=true vertical=false lines=2 bounds=Rect(267, 1296 - 632, 1340)

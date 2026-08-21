@@ -1,0 +1,46 @@
+D/UndispatchedCoroutine: regression:ch35-f5aff9af.jpg pipeline: original path (900x16000, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 0 (900x1392) read nothing
+D/SimplePageReader: Band at 900 (900x1392) read nothing
+D/SimplePageReader: Band at 1800 (900x1392) read nothing
+D/SimplePageReader: Band at 2700 (900x1392) read nothing
+D/SimplePageReader: Band at 7200 (900x1392) read nothing
+D/SimplePageReader: Band at 8100 (900x1392) read nothing
+D/SimplePageReader: Band at 9900 (900x1392) read nothing
+D/SimplePageReader: Band at 11700 (900x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=1, ja=1, zh=1, en=82
+D/SimplePageReader: Read 8 lettering region(s) from 30 line(s) as 'en'
+D/SimplePageReader:   region Rect(75, 4240 - 590, 4392): ...YOU ACTUALLY / SHOWED UP WITHOUT / RUNNING AWAY?
+D/SimplePageReader:   region Rect(210, 5627 - 774, 5861): I THOUGHT / YOU'D BE SCARED / SINCE THE VENUE IS / MY MANSION.
+D/SimplePageReader:   region Rect(74, 6585 - 825, 6784): YOURE NOTHING / WITHOUT YOUR HOUSE, / AREN'T YOU?
+D/SimplePageReader:   region Rect(108, 9669 - 586, 9913): YOU DON'T / HAVE TO SAY / HURTFUL THINGS / ON PURPOSE.
+D/SimplePageReader:   region Rect(221, 11318 - 795, 11576): LADY DIELA, / YOU'RE ALREADY / STRONG ENOUGH, / YES?
+D/SimplePageReader:   region Rect(76, 13297 - 714, 13563): ARE YOU SURE YOU / DON'T WANT TO WATCH / FROM UP CLOSE? ITS A / DUEL BETWEEN YOUR / APPRENTICES.
+D/SimplePageReader:   region Rect(318, 14652 - 738, 14877): I'M TRYING / NOT TO CAUSE / UNNECESSARY / DISTRACTION.
+D/SimplePageReader:   region Rect(97, 15505 - 572, 15676): I WANTIT TO / BE A DUEL IN ITS / PUREST FORM,
+D/UndispatchedCoroutine: This series reads as 'en' (331 chars); remembering it
+D/PageTranslator: Merged 4 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 2 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(210, 5627 - 774, 5861): best containment 0%
+D/PageTranslator: No balloon for Rect(74, 6585 - 825, 6784): best containment 4%
+D/PageTranslator: No balloon for Rect(108, 9669 - 586, 9913): best containment 1%
+D/PageTranslator: No balloon for Rect(221, 11318 - 795, 11576): best containment 6%
+D/PageTranslator: No balloon for Rect(76, 13297 - 714, 13563): best containment 2%
+D/PageTranslator: No balloon for Rect(318, 14652 - 738, 14877): best containment 4%
+D/PageTranslator: No balloon for Rect(97, 15505 - 572, 15676): best containment 7%
+D/PageTranslator: Grouped 8 region(s) by balloon
+D/UndispatchedCoroutine: regression:ch35-f5aff9af.jpg rendering 8/8 translated bubbles
+D/BubbleRenderer: Simple: Rect(76, 13297 - 714, 13563) textBlock=true vertical=false lines=5 bounds=Rect(100, 13307 - 690, 13553)
+D/BubbleRenderer: Simple: Rect(74, 6585 - 825, 6784) textBlock=true vertical=false lines=3 bounds=Rect(102, 6592 - 797, 6777)
+D/BubbleRenderer: Simple: Rect(221, 11318 - 795, 11576) textBlock=true vertical=false lines=4 bounds=Rect(242, 11328 - 774, 11566)
+D/BubbleRenderer: Simple: Rect(210, 5627 - 774, 5861) textBlock=true vertical=false lines=4 bounds=Rect(231, 5636 - 753, 5852)
+D/BubbleRenderer: Simple: Rect(108, 9669 - 586, 9913) textBlock=true vertical=false lines=4 bounds=Rect(126, 9678 - 568, 9904)
+D/BubbleRenderer: Simple: Rect(318, 14652 - 738, 14877) textBlock=true vertical=false lines=4 bounds=Rect(334, 14660 - 722, 14869)
+D/BubbleRenderer: Simple: Rect(97, 15505 - 572, 15676) textBlock=true vertical=false lines=3 bounds=Rect(115, 15511 - 554, 15670)
+D/BubbleRenderer: Simple: Rect(75, 4240 - 590, 4392) textBlock=true vertical=false lines=3 bounds=Rect(94, 4246 - 571, 4386)

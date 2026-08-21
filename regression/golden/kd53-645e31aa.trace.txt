@@ -1,0 +1,74 @@
+D/UndispatchedCoroutine: regression:kd53-645e31aa.jpg pipeline: original path (800x12048, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 2700 (800x1392) read nothing
+D/SimplePageReader: Band at 4500 (800x1392) read nothing
+D/SimplePageReader: Band at 6300 (800x1392) read nothing
+D/SimplePageReader: Band at 0 (182x171) read nothing
+D/SimplePageReader: Band at 0 (157x164) read nothing
+D/SimplePageReader: Band at 0 (220x188) read nothing
+D/SimplePageReader: Band at 0 (182x171) read nothing
+D/SimplePageReader: Band at 0 (157x164) read nothing
+D/SimplePageReader: Band at 0 (182x171) read nothing
+D/SimplePageReader: Band at 0 (157x164) read nothing
+D/SimplePageReader: Band at 0 (182x171) read nothing
+D/SimplePageReader: Band at 0 (157x164) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=0, zh=1, en=38
+D/SimplePageReader: Band at 2700 (800x1392) read nothing
+D/SimplePageReader: Band at 4500 (800x1392) read nothing
+D/SimplePageReader: Band at 5400 (800x1392) read nothing
+D/SimplePageReader: Band at 6300 (800x1392) read nothing
+D/SimplePageReader: Band at 2700 (800x1392) read nothing
+D/SimplePageReader: Band at 5400 (800x1392) read nothing
+D/SimplePageReader: Band at 6300 (800x1392) read nothing
+D/SimplePageReader: Dropping R as noise rather than dialogue
+D/SimplePageReader: Read 14 lettering region(s) from 21 line(s) as 'en'
+D/SimplePageReader:   region Rect(251, 444 - 677, 611): HOLY FCK! / THIS BTCH'S MANA IS / DISRLIPTING MY SPIRIT / TRANSFER!!
+D/SimplePageReader:   region Rect(83, 1273 - 297, 1305): YOU CAN READ THE CHAPTER ON: / EN-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(209, 1817 - 596, 1994): STOP RIGHT / NOW, YOU FCKING / BTCH..!
+D/SimplePageReader:   region Rect(523, 2808 - 667, 2941): 923
+D/SimplePageReader:   region Rect(140, 4458 - 411, 4509): ...GUIDANCE,
+D/SimplePageReader:   region Rect(493, 5520 - 679, 5672): 2248®
+D/SimplePageReader:   region Rect(154, 7918 - 434, 7960): SYNTHESIS...
+D/SimplePageReader:   region Rect(402, 8490 - 664, 8523): COMPRESSON...
+D/SimplePageReader:   region Rect(392, 9256 - 635, 9302): GUIDANCE.
+D/SimplePageReader:   region Rect(58, 9655 - 348, 9693): COMPRESSION.
+D/SimplePageReader:   region Rect(481, 10701 - 706, 10743): GUIDANCE.
+D/SimplePageReader:   region Rect(119, 11017 - 373, 11051): COMPRESSION.
+D/SimplePageReader:   region Rect(395, 11479 - 641, 11525): GUIDANCE.
+D/SimplePageReader:   region Rect(156, 11872 - 642, 11952): [TELEKINESIS (S)I
+D/UndispatchedCoroutine: This series reads as 'en' (206 chars); remembering it
+D/PageTranslator: Merged 32 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 7 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(251, 444 - 677, 611): best containment 13%
+D/PageTranslator: No balloon for Rect(523, 2808 - 667, 2941): best containment 2%
+D/PageTranslator: No balloon for Rect(140, 4458 - 411, 4509): best containment 28%
+D/PageTranslator: No balloon for Rect(493, 5520 - 679, 5672): best containment 0%
+D/PageTranslator: No balloon for Rect(154, 7918 - 434, 7960): best containment 32%
+D/PageTranslator: No balloon for Rect(392, 9256 - 635, 9302): best containment 56%
+D/PageTranslator: No balloon for Rect(58, 9655 - 348, 9693): best containment 55%
+D/PageTranslator: No balloon for Rect(481, 10701 - 706, 10743): best containment 36%
+D/PageTranslator: No balloon for Rect(395, 11479 - 641, 11525): best containment 25%
+D/PageTranslator: No balloon for Rect(156, 11872 - 642, 11952): best containment 0%
+D/PageTranslator: Grouped 14 region(s) by balloon
+D/UndispatchedCoroutine: Dropping unchanged translation for bubble 4
+D/UndispatchedCoroutine: Dropping unchanged translation for bubble 6
+D/UndispatchedCoroutine: regression:kd53-645e31aa.jpg rendering 12/14 translated bubbles
+D/BubbleRenderer: Simple: Rect(251, 444 - 677, 611) textBlock=true vertical=false lines=4 bounds=Rect(267, 450 - 661, 605)
+D/BubbleRenderer: Simple: Rect(209, 1817 - 596, 1994) textBlock=true vertical=false lines=3 bounds=Rect(223, 1824 - 582, 1987)
+D/BubbleRenderer: Simple: Rect(156, 11872 - 642, 11952) textBlock=true vertical=false lines=1 bounds=Rect(174, 11876 - 624, 11948)
+D/BubbleRenderer: Simple: Rect(140, 4458 - 411, 4509) textBlock=true vertical=false lines=1 bounds=Rect(150, 4462 - 401, 4505)
+D/BubbleRenderer: Simple: Rect(154, 7918 - 434, 7960) textBlock=true vertical=false lines=1 bounds=Rect(164, 7922 - 424, 7956)
+D/BubbleRenderer: Simple: Rect(395, 11479 - 641, 11525) textBlock=true vertical=false lines=1 bounds=Rect(404, 11483 - 632, 11521)
+D/BubbleRenderer: Simple: Rect(392, 9256 - 635, 9302) textBlock=true vertical=false lines=1 bounds=Rect(401, 9260 - 626, 9298)
+D/BubbleRenderer: Simple: Rect(58, 9655 - 348, 9693) textBlock=true vertical=false lines=1 bounds=Rect(69, 9659 - 337, 9689)
+D/BubbleRenderer: Simple: Rect(481, 10701 - 706, 10743) textBlock=true vertical=false lines=1 bounds=Rect(489, 10705 - 698, 10739)
+D/BubbleRenderer: Simple: Rect(402, 8490 - 664, 8523) textBlock=true vertical=false lines=1 bounds=Rect(412, 8494 - 654, 8519)
+D/BubbleRenderer: Simple: Rect(119, 11017 - 373, 11051) textBlock=true vertical=false lines=1 bounds=Rect(128, 11021 - 364, 11047)
+D/BubbleRenderer: Simple: Rect(83, 1273 - 297, 1305) textBlock=true vertical=false lines=2 bounds=Rect(91, 1277 - 289, 1301)
+D/BubbleRenderer: bubble=BubbleBox(left=83, top=1273, right=297, bottom=1305, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) ghost gate: erased 669 surviving px of original lettering

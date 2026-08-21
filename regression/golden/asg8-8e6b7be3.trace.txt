@@ -1,0 +1,41 @@
+D/UndispatchedCoroutine: regression:asg8-8e6b7be3.jpg pipeline: original path (1280x10920, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 1800 (1280x1392) read nothing
+D/SimplePageReader: Band at 3600 (1280x1392) read nothing
+D/SimplePageReader: Band at 4500 (1280x1392) read nothing
+D/SimplePageReader: Band at 5400 (1280x1392) read nothing
+D/SimplePageReader: Band at 6300 (1280x1392) read nothing
+D/SimplePageReader: Band at 9000 (1280x1392) read nothing
+D/SimplePageReader: Band at 9900 (1280x1212) read nothing
+D/SimplePageReader: Band at 0 (100x224) read nothing
+D/SimplePageReader: Band at 0 (664x228) read nothing
+D/SimplePageReader: Band at 0 (100x224) read nothing
+D/SimplePageReader: Band at 0 (100x224) read nothing
+D/SimplePageReader: Band at 0 (100x224) read nothing
+D/SimplePageReader: Region probe over 4 region(s): ko=0, ja=0, zh=0, en=30
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Band at 0 (1280x1200) read nothing
+D/SimplePageReader: Dropping V as noise rather than dialogue
+D/SimplePageReader: Read 3 lettering region(s) from 4 line(s) as 'en'
+D/SimplePageReader:   region Rect(129, 298 - 795, 492): SWORD CUT
+D/SimplePageReader:   region Rect(633, 3520 - 1255, 3590): KAISCANS.COM
+D/SimplePageReader:   region Rect(401, 8278 - 1021, 8348): KAISCANS.COM
+D/UndispatchedCoroutine: This series reads as 'en' (30 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=129, top=298, right=795, bottom=492, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: SWORD CUT
+D/PageTranslator: Merged 7 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 6 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(633, 3520 - 1255, 3590): best containment 8%
+D/PageTranslator: No balloon for Rect(401, 8278 - 1021, 8348): best containment 11%
+D/PageTranslator: Grouped 2 region(s) by balloon
+D/UndispatchedCoroutine: regression:asg8-8e6b7be3.jpg rendering 2/2 translated bubbles
+D/BubbleRenderer: Simple: Rect(633, 3520 - 1255, 3590) textBlock=true vertical=false lines=1 bounds=Rect(656, 3524 - 1232, 3586)
+D/BubbleRenderer: Simple: Rect(401, 8278 - 1021, 8348) textBlock=true vertical=false lines=1 bounds=Rect(424, 8282 - 998, 8344)
+D/BubbleRenderer: bubble=BubbleBox(left=401, top=8278, right=1021, bottom=8348, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) ghost gate: erased 2811 surviving px of original lettering

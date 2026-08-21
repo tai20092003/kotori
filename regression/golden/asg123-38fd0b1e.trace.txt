@@ -1,0 +1,31 @@
+D/UndispatchedCoroutine: regression:asg123-38fd0b1e.jpg pipeline: original path (800x6350, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Probe inconclusive (best 'zh' scored 4); leaving the script open
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=3, zh=0, en=128
+D/SimplePageReader: Read 10 lettering region(s) from 44 line(s) as 'en'
+D/SimplePageReader:   region Rect(346, 871 - 778, 1095): BUT THE COUNTRIES / THAT ENTERED EARLIER / HAVE ALREADY FORMED / SOME ALLIANCES/ WE / ABSOLUTELY CANNOT / BE CARELESS!
+D/SimplePageReader:   region Rect(112, 1131 - 627, 1394): BEFORE FACING OUR / ULTIMATE OPPONENT, / Y-COUNTRY WE MUST / PRESERVE OUR STRENGTH! / IT IS SAFEST IE WE CAN / FIND ANOTHER ALLY TO JoIN / FORCES WITH!
+D/SimplePageReader:   region Rect(168, 1660 - 679, 1710): NATIDNAL WAR POINTS LEADERBOARO
+D/SimplePageReader:   region Rect(260, 1759 - 577, 2226): HURXIA: 237 MILLIDN / DNY: L.OB MILLION / HCOUNTRY: OMLLION / KCOUNTRS: 0 MILION / B-EOUNTRY: 0O MILLION / LEOUNTRY: O MILLION / ZWEO MILLION / Y-COUNIRY: 0 MULION
+D/SimplePageReader:   region Rect(343, 3239 - 800, 3325): LOOKING AT THE ENTRY ORDER AND / POINTS OF EACH COUNTRY, IT'S NOT / HARD TO DEDUCE...
+D/SimplePageReader:   region Rect(83, 3424 - 587, 3644): HUAXIA DEFINITELY HID / THEIR COMBAT POWER, AND HAD / BATTLES WITH N-COUNTRY AND / H-COUNTRY SUCCESSIVELY, AND / THEN COOPERATED / SUCCESSIVELY!
+D/SimplePageReader:   region Rect(340, 3934 - 696, 4043): THIS GUESS BY NANDA / IS CURRENTLY THE / MOST ACCURATE...
+D/SimplePageReader:   region Rect(344, 4813 - 784, 4955): BESIDES BEING SMART, / IT'S ALSO POSSIBLE THEY / DIDN'T RECEIVE NEWS FROM / THE TRAITORS BACK HOME..
+D/SimplePageReader:   region Rect(22, 5433 - 465, 5577): AFTER ALL, HUAXIA'S / STRENGTH IN PAST / NATIONAL WARS WAS INDEED / NOT WEAK...
+D/SimplePageReader:   region Rect(94, 6130 - 337, 6166): YOU CAN READ THE CHAPTER ON: / EN-THUNDERSCANS.COM
+D/UndispatchedCoroutine: This series reads as 'en' (736 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=168, top=1660, right=679, bottom=1710, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: NATIDNAL WAR POINTS LEADERBOARO
+D/PageTranslator: Merged 28 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(112, 1131 - 627, 1394): best containment 26%
+D/PageTranslator: No balloon for Rect(260, 1759 - 577, 2226): best containment 18%
+D/PageTranslator: Grouped 9 region(s) by balloon
+D/UndispatchedCoroutine: regression:asg123-38fd0b1e.jpg rendering 9/9 translated bubbles
+D/BubbleRenderer: Simple: Rect(260, 1759 - 577, 2226) textBlock=true vertical=false lines=8 bounds=Rect(272, 1776 - 565, 2209)
+D/BubbleRenderer: Simple: Rect(112, 1131 - 627, 1394) textBlock=true vertical=false lines=7 bounds=Rect(131, 1141 - 608, 1384)
+D/BubbleRenderer: Simple: Rect(83, 3424 - 587, 3644) textBlock=true vertical=false lines=6 bounds=Rect(102, 3432 - 568, 3636)
+D/BubbleRenderer: Simple: Rect(346, 871 - 778, 1095) textBlock=true vertical=false lines=6 bounds=Rect(362, 879 - 762, 1087)
+D/BubbleRenderer: Simple: Rect(22, 5433 - 465, 5577) textBlock=true vertical=false lines=4 bounds=Rect(38, 5438 - 449, 5572)
+D/BubbleRenderer: Simple: Rect(344, 4813 - 784, 4955) textBlock=true vertical=false lines=4 bounds=Rect(360, 4818 - 768, 4950)
+D/BubbleRenderer: Simple: Rect(343, 3239 - 800, 3325) textBlock=true vertical=false lines=3 bounds=Rect(360, 3243 - 787, 3321)
+D/BubbleRenderer: Simple: Rect(340, 3934 - 696, 4043) textBlock=true vertical=false lines=3 bounds=Rect(353, 3938 - 683, 4039)
+D/BubbleRenderer: Simple: Rect(94, 6130 - 337, 6166) textBlock=true vertical=false lines=2 bounds=Rect(103, 6134 - 328, 6162)

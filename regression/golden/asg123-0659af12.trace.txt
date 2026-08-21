@@ -1,0 +1,42 @@
+D/UndispatchedCoroutine: regression:asg123-0659af12.jpg pipeline: original path (800x6505, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best 'zh' scored 2); leaving the script open
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=0, zh=4, en=123
+D/SimplePageReader: Not one paragraph: Rect(46, 145 - 768, 266) + Rect(29, 392 - 771, 478) — type 121 vs 42, same paper: true
+D/SimplePageReader: Read 12 lettering region(s) from 20 line(s) as 'en'
+D/SimplePageReader:   region Rect(17, 140 - 797, 271): AWARNING!
+D/SimplePageReader:   region Rect(0, 388 - 800, 482): READERTHAT DOES NOT SUPPORT / OUR WEBSITE HAS BEEN DETECTED!
+D/SimplePageReader:   region Rect(50, 576 - 732, 666): PLEASE AEAD THIS SERIES ON DUR WEBSITE / EN-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(1, 722 - 772, 868): TO SUPPORT US IN CONTINUING TO PUBLISH / MORE AMAZING SERIES WITH THE BEST POSsiBLE / qUALİTY AND TAANSLATION
+D/SimplePageReader:   region Rect(472, 936 - 781, 969): - THUNDERSCANS TEAM
+D/SimplePageReader:   region Rect(39, 1210 - 761, 1383): READ AT EN-THUNDERSCANS.COM / TO SUPPORT US!
+D/SimplePageReader:   region Rect(225, 2842 - 582, 2884): DooMSDAY SwORD GoD
+D/SimplePageReader:   region Rect(309, 3877 - 514, 3910): ZXY UNITED TEAM
+D/SimplePageReader:   region Rect(164, 4431 - 549, 4537): EVERYONE, WE AND / COUNTRY ARE THE LAST / TO ENTER!
+D/SimplePageReader:   region Rect(178, 5519 - 556, 5589): THIS PROVES WE ARE / TIED FOR STRONGEST!
+D/SimplePageReader:   region Rect(370, 5955 - 596, 5994): YES! CAPTAIN!
+D/SimplePageReader:   region Rect(457, 6323 - 689, 6354): ZXY CAPTAIN: NANDA
+D/UndispatchedCoroutine: This series reads as 'en' (367 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=17, top=140, right=797, bottom=271, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: AWARNING!
+D/UndispatchedCoroutine: Dropped BubbleBox(left=225, top=2842, right=582, bottom=2884, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: DooMSDAY SwORD GoD
+D/PageTranslator: Merged 19 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(0, 388 - 800, 482): best containment 53%
+D/PageTranslator: No balloon for Rect(50, 576 - 732, 666): best containment 13%
+D/PageTranslator: No balloon for Rect(1, 722 - 772, 868): best containment 7%
+D/PageTranslator: No balloon for Rect(472, 936 - 781, 969): best containment 59%
+D/PageTranslator: No balloon for Rect(39, 1210 - 761, 1383): best containment 21%
+D/PageTranslator: Grouped 10 region(s) by balloon
+D/UndispatchedCoroutine: regression:asg123-0659af12.jpg rendering 10/10 translated bubbles
+D/BubbleRenderer: Simple: Rect(39, 1210 - 761, 1383) textBlock=true vertical=false lines=2 bounds=Rect(66, 1216 - 734, 1377)
+D/BubbleRenderer: Simple: Rect(1, 722 - 772, 868) textBlock=true vertical=false lines=3 bounds=Rect(30, 727 - 743, 863)
+D/BubbleRenderer: Simple: Rect(0, 388 - 800, 482) textBlock=true vertical=false lines=2 bounds=Rect(29, 392 - 771, 478)
+D/BubbleRenderer: Simple: Rect(50, 576 - 732, 666) textBlock=true vertical=false lines=2 bounds=Rect(75, 580 - 707, 662)
+D/BubbleRenderer: Simple: Rect(164, 4431 - 549, 4537) textBlock=true vertical=false lines=3 bounds=Rect(178, 4435 - 535, 4533)
+D/BubbleRenderer: Simple: Rect(178, 5519 - 556, 5589) textBlock=true vertical=false lines=2 bounds=Rect(192, 5523 - 542, 5585)
+D/BubbleRenderer: Simple: Rect(472, 936 - 781, 969) textBlock=true vertical=false lines=1 bounds=Rect(483, 940 - 770, 965)
+D/BubbleRenderer: Simple: Rect(370, 5955 - 596, 5994) textBlock=true vertical=false lines=1 bounds=Rect(378, 5959 - 588, 5990)
+D/BubbleRenderer: Simple: Rect(457, 6323 - 689, 6354) textBlock=true vertical=false lines=1 bounds=Rect(466, 6327 - 680, 6350)
+D/BubbleRenderer: Simple: Rect(309, 3877 - 514, 3910) textBlock=true vertical=false lines=1 bounds=Rect(317, 3881 - 506, 3906)

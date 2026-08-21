@@ -1,0 +1,40 @@
+D/UndispatchedCoroutine: regression:kd53-ada33a8e.jpg pipeline: original path (800x11498, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 7200 (800x1392) read nothing
+D/SimplePageReader: Band at 9900 (800x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=0, zh=0, en=89
+D/SimplePageReader: Read 11 lettering region(s) from 32 line(s) as 'en'
+D/SimplePageReader:   region Rect(140, 243 - 684, 381): BO0OM!!
+D/SimplePageReader:   region Rect(83, 2058 - 296, 2090): YOU CAN READ THE CHAPTER ON: / EN-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(119, 2676 - 497, 2791): KHEHEHE! / KYAHAHAHAHA!
+D/SimplePageReader:   region Rect(151, 3828 - 646, 4141): BE GRATEFUL / THAT I MATCHED / YoUR BODY TO THAT / SI22LING FRIED FACE / OF YOURS!
+D/SimplePageReader:   region Rect(330, 4739 - 712, 4920): ...HAA, / WHAT A PAIN / DEALING WITH THAT / OLD BAG.
+D/SimplePageReader:   region Rect(78, 5105 - 585, 5325): IF NOT FOR THAT / B*TCH'S INTERFERENCE, / I WOULD'VE REACHED THE / DUNGEON BOSS ROOM / AGES AGO.
+D/SimplePageReader:   region Rect(380, 5358 - 709, 5451): LORD NOAH IS GONNA BE / DISAPPOLNTED
+D/SimplePageReader:   region Rect(220, 7019 - 625, 7213): BESIDES, / ADAPTING TO A / NEW BODY IS SUCH / A HASSLE.
+D/SimplePageReader:   region Rect(147, 8511 - 654, 8597): [SPIRIT TRANSFERI
+D/SimplePageReader:   region Rect(167, 9704 - 633, 9995): AN ABILITY / BRANGH THAT ALOWS / THE USER TO SWITGH / BODIES,
+D/SimplePageReader:   region Rect(115, 11273 - 683, 11418): AND IZEL HALIFA 'S UNIQUE / SHEDDING TECHNIQUE.
+D/UndispatchedCoroutine: This series reads as 'en' (388 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=140, top=243, right=684, bottom=381, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: BO0OM!!
+D/UndispatchedCoroutine: Dropped BubbleBox(left=147, top=8511, right=654, bottom=8597, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: [SPIRIT TRANSFERI
+D/UndispatchedCoroutine: Dropped BubbleBox(left=167, top=9704, right=633, bottom=9995, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: AN ABILITY
+D/UndispatchedCoroutine: BRANGH THAT ALOWS
+D/UndispatchedCoroutine: THE USER TO SWITGH
+D/UndispatchedCoroutine: BODIES,
+D/PageTranslator: Merged 28 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(151, 3828 - 646, 4141): best containment 4%
+D/PageTranslator: No balloon for Rect(330, 4739 - 712, 4920): best containment 61%
+D/PageTranslator: No balloon for Rect(115, 11273 - 683, 11418): best containment 0%
+D/PageTranslator: Grouped 8 region(s) by balloon
+D/UndispatchedCoroutine: regression:kd53-ada33a8e.jpg rendering 8/8 translated bubbles
+D/BubbleRenderer: Simple: Rect(151, 3828 - 646, 4141) textBlock=true vertical=false lines=5 bounds=Rect(169, 3840 - 628, 4129)
+D/BubbleRenderer: Simple: Rect(78, 5105 - 585, 5325) textBlock=true vertical=false lines=5 bounds=Rect(97, 5113 - 566, 5317)
+D/BubbleRenderer: Simple: Rect(115, 11273 - 683, 11418) textBlock=true vertical=false lines=2 bounds=Rect(136, 11278 - 662, 11413)
+D/BubbleRenderer: Simple: Rect(220, 7019 - 625, 7213) textBlock=true vertical=false lines=4 bounds=Rect(235, 7026 - 610, 7206)
+D/BubbleRenderer: Simple: Rect(330, 4739 - 712, 4920) textBlock=true vertical=false lines=4 bounds=Rect(344, 4746 - 698, 4913)
+D/BubbleRenderer: Simple: Rect(119, 2676 - 497, 2791) textBlock=true vertical=false lines=2 bounds=Rect(133, 2680 - 483, 2787)
+D/BubbleRenderer: Simple: Rect(380, 5358 - 709, 5451) textBlock=true vertical=false lines=2 bounds=Rect(392, 5362 - 697, 5447)
+D/BubbleRenderer: Simple: Rect(83, 2058 - 296, 2090) textBlock=true vertical=false lines=2 bounds=Rect(91, 2062 - 288, 2086)
+D/BubbleRenderer: bubble=BubbleBox(left=83, top=2058, right=296, bottom=2090, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) ghost gate: erased 643 surviving px of original lettering

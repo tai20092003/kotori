@@ -1,0 +1,41 @@
+D/UndispatchedCoroutine: regression:kd53-a5544ef9.jpg pipeline: original path (800x11879, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best 'ja' scored 3); leaving the script open
+D/SimplePageReader: Band at 8100 (800x1392) read nothing
+D/SimplePageReader: Band at 9000 (800x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=1, ja=0, zh=1, en=102
+D/SimplePageReader: Read 9 lettering region(s) from 34 line(s) as 'en'
+D/SimplePageReader:   region Rect(238, 102 - 668, 306): AS YOU / CAN SEE, MY DOLLS / ARE FORGED FROM / 'MYTHRIUM',
+D/SimplePageReader:   region Rect(113, 1267 - 535, 1379): A NOBLE / METAL THAT COMPLETELY / RESISTS MANA,
+D/SimplePageReader:   region Rect(253, 1926 - 711, 2169): IT'S PHYSICALLY / IMPOSSIBLE TO / DEAL DIRECT DAMAGE / TO MY DOLLS USING / TELEKINESIS.
+D/SimplePageReader:   region Rect(71, 3051 - 606, 3294): AT BEST, / uSING DIRT AND / GRAVEL TO BLOCK THEM / IS THE MOST YOu / CAN DO.
+D/SimplePageReader:   region Rect(112, 3843 - 675, 4048): ACTING SO / COCKY AFTER SMASHING / JUST ONE ESCORT / DOLL....
+D/SimplePageReader:   region Rect(90, 5517 - 692, 5771): TSK, LOWLY / CREATURES ALWAYS TRy / TO CRAWL UP THE MOMENT / THEY SEE A TINY SLIVER / OF HOPE.
+D/SimplePageReader:   region Rect(83, 7201 - 296, 7234): YOU CAN READ THE CHAPTER ON: / EN-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(194, 7660 - 598, 7818): THAT'S / THE END OF THE / ENTERTAINMENT.
+D/SimplePageReader:   region Rect(382, 10913 - 663, 11073): BE TORN / TO SHREDS / AND DIE.
+D/UndispatchedCoroutine: This series reads as 'en' (392 chars); remembering it
+D/PageTranslator: Merged 14 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(253, 1926 - 711, 2169): best containment 68%
+D/PageTranslator: No balloon for Rect(71, 3051 - 606, 3294): best containment 44%
+D/PageTranslator: No balloon for Rect(112, 3843 - 675, 4048): best containment 7%
+D/PageTranslator: No balloon for Rect(90, 5517 - 692, 5771): best containment 10%
+D/PageTranslator: No balloon for Rect(194, 7660 - 598, 7818): best containment 11%
+D/PageTranslator: Grouped 9 region(s) by balloon
+D/UndispatchedCoroutine: regression:kd53-a5544ef9.jpg rendering 9/9 translated bubbles
+D/BubbleRenderer: Simple: Rect(90, 5517 - 692, 5771) textBlock=true vertical=false lines=5 bounds=Rect(112, 5526 - 670, 5762)
+D/BubbleRenderer: Simple: Rect(71, 3051 - 606, 3294) textBlock=true vertical=false lines=5 bounds=Rect(91, 3060 - 586, 3285)
+D/BubbleRenderer: Simple: Rect(112, 3843 - 675, 4048) textBlock=true vertical=false lines=4 bounds=Rect(133, 3851 - 654, 4040)
+D/BubbleRenderer: Simple: Rect(253, 1926 - 711, 2169) textBlock=true vertical=false lines=5 bounds=Rect(270, 1935 - 694, 2160)
+D/BubbleRenderer: Simple: Rect(238, 102 - 668, 306) textBlock=true vertical=false lines=4 bounds=Rect(254, 110 - 652, 298)
+D/BubbleRenderer: Simple: Rect(194, 7660 - 598, 7818) textBlock=true vertical=false lines=3 bounds=Rect(209, 7666 - 583, 7812)
+D/BubbleRenderer: Simple: Rect(113, 1267 - 535, 1379) textBlock=true vertical=false lines=3 bounds=Rect(129, 1271 - 519, 1375)
+D/BubbleRenderer: Simple: Rect(382, 10913 - 663, 11073) textBlock=true vertical=false lines=3 bounds=Rect(392, 10919 - 653, 11067)
+D/BubbleRenderer: Simple: Rect(83, 7201 - 296, 7234) textBlock=true vertical=false lines=2 bounds=Rect(91, 7205 - 288, 7230)
+D/BubbleRenderer: bubble=BubbleBox(left=83, top=7201, right=296, bottom=7234, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) ghost gate: erased 688 surviving px of original lettering

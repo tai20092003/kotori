@@ -1,0 +1,43 @@
+D/UndispatchedCoroutine: regression:ch35-ab8f7cc3.jpg pipeline: original path (900x16000, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 0 (900x1392) read nothing
+D/SimplePageReader: Band at 900 (900x1392) read nothing
+D/SimplePageReader: Band at 1800 (900x1392) read nothing
+D/SimplePageReader: Band at 2700 (900x1392) read nothing
+D/SimplePageReader: Band at 3600 (900x1392) read nothing
+D/SimplePageReader: Band at 4500 (900x1392) read nothing
+D/SimplePageReader: Band at 5400 (900x1392) read nothing
+D/SimplePageReader: Band at 6300 (900x1392) read nothing
+D/SimplePageReader: Band at 7200 (900x1392) read nothing
+D/SimplePageReader: Band at 8100 (900x1392) read nothing
+D/SimplePageReader: Band at 9000 (900x1392) read nothing
+D/SimplePageReader: Band at 9900 (900x1392) read nothing
+D/SimplePageReader: Band at 10800 (900x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=1, zh=0, en=76
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Band at 0 (900x1200) read nothing
+D/SimplePageReader: Read 4 lettering region(s) from 13 line(s) as 'en'
+D/SimplePageReader:   region Rect(99, 12690 - 451, 12871): VERY / FAINT WIND / MAGIC...
+D/SimplePageReader:   region Rect(68, 14107 - 626, 14291): BUT WITH / DELICATE CONTROL / AND WITHOUT A SINGLE / BIT OF WASTE,
+D/SimplePageReader:   region Rect(463, 14443 - 807, 14589): SHE / EVADED THAT / BARRAGE.
+D/SimplePageReader:   region Rect(219, 15258 - 683, 15388): ON TOP OF / THAT, PRECISE MANA / DETECTION.
+D/UndispatchedCoroutine: This series reads as 'en' (118 chars); remembering it
+D/PageTranslator: Merged 4 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 1 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(99, 12690 - 451, 12871): best containment 12%
+D/PageTranslator: No balloon for Rect(219, 15258 - 683, 15388): best containment 7%
+D/PageTranslator: Grouped 4 region(s) by balloon
+D/UndispatchedCoroutine: regression:ch35-ab8f7cc3.jpg rendering 4/4 translated bubbles
+D/BubbleRenderer: Simple: Rect(68, 14107 - 626, 14291) textBlock=true vertical=false lines=4 bounds=Rect(89, 14114 - 605, 14284)
+D/BubbleRenderer: Simple: Rect(99, 12690 - 451, 12871) textBlock=true vertical=false lines=3 bounds=Rect(112, 12697 - 438, 12864)
+D/BubbleRenderer: Simple: Rect(219, 15258 - 683, 15388) textBlock=true vertical=false lines=3 bounds=Rect(236, 15263 - 666, 15383)
+D/BubbleRenderer: Simple: Rect(463, 14443 - 807, 14589) textBlock=true vertical=false lines=3 bounds=Rect(476, 14448 - 794, 14584)

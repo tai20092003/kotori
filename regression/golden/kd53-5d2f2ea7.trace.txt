@@ -1,0 +1,46 @@
+D/UndispatchedCoroutine: regression:kd53-5d2f2ea7.jpg pipeline: original path (800x14634, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best 'ja' scored 1); leaving the script open
+D/SimplePageReader: Band at 0 (800x1392) read nothing
+D/SimplePageReader: Band at 7200 (800x1392) read nothing
+D/SimplePageReader: Band at 11700 (800x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=1, ja=0, zh=0, en=94
+D/SimplePageReader: Dropping N as noise rather than dialogue
+D/SimplePageReader: Read 12 lettering region(s) from 42 line(s) as 'en'
+D/SimplePageReader:   region Rect(86, 1756 - 296, 1790): YOU CAN READ THE CHAPTER ON: / EN / |-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(206, 2629 - 582, 2836): REMEMBER. / YOU MUST NEVER / STEP INTO THIS / FIGHT.
+D/SimplePageReader:   region Rect(104, 3331 - 528, 3513): YOUR ROLE, / YOUNG LADY, IS TO / PREVENT HER'SPIRIT / TRANSFER'.
+D/SimplePageReader:   region Rect(157, 4370 - 681, 4590): WHEN SHE / FEELS THREATENED / WHILE FIGHTING ME, SHE'LL / DEFINITELY TRY TO / SWITCH BODIES.
+D/SimplePageReader:   region Rect(359, 5031 - 591, 5192): THAT'S / WHEN YOu / STEP IN.
+D/SimplePageReader:   region Rect(408, 5851 - 629, 5922): BUT...
+D/SimplePageReader:   region Rect(131, 6414 - 653, 6694): KUGH..!! / IM AN LD BAG / WHO CAN'T GUARANTEE I / WON'T LET A PRETTY GIRL / GET HURT IF YOu GET / TOO CLOSE.
+D/SimplePageReader:   region Rect(176, 8313 - 616, 8528): SO WILL / YOu LISTEN TO / THIS OLD WOMAN'S / REQUEST?
+D/SimplePageReader:   region Rect(167, 9698 - 635, 9816): IM SORRY I CAN'T FIGHT / ALONGSIDE YOU, LIHUA.!
+D/SimplePageReader:   region Rect(325, 10908 - 720, 10999): HAAAAAP!
+D/SimplePageReader:   region Rect(302, 13914 - 658, 14130): KUGH...!! / THIS B*TCH IS / THE ONE WHO WAS / BEHIND THAT OLD / HAG EARLIER...
+D/SimplePageReader:   region Rect(172, 14283 - 440, 14440): SHE / PIPN'TRUN / AWAY?!
+D/UndispatchedCoroutine: This series reads as 'en' (424 chars); remembering it
+D/PageTranslator: Merged 27 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 7 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(359, 5031 - 591, 5192): best containment 21%
+D/PageTranslator: No balloon for Rect(408, 5851 - 629, 5922): best containment 17%
+D/PageTranslator: No balloon for Rect(176, 8313 - 616, 8528): best containment 21%
+D/PageTranslator: No balloon for Rect(325, 10908 - 720, 10999): best containment 0%
+D/PageTranslator: No balloon for Rect(302, 13914 - 658, 14130): best containment 28%
+D/PageTranslator: No balloon for Rect(172, 14283 - 440, 14440): best containment 45%
+D/PageTranslator: Grouped 12 region(s) by balloon
+D/UndispatchedCoroutine: regression:kd53-5d2f2ea7.jpg rendering 12/12 translated bubbles
+D/BubbleRenderer: Simple: Rect(131, 6414 - 653, 6694) textBlock=true vertical=false lines=6 bounds=Rect(150, 6424 - 634, 6684)
+D/BubbleRenderer: Simple: Rect(157, 4370 - 681, 4590) textBlock=true vertical=false lines=5 bounds=Rect(176, 4378 - 662, 4582)
+D/BubbleRenderer: Simple: Rect(176, 8313 - 616, 8528) textBlock=true vertical=false lines=4 bounds=Rect(192, 8321 - 600, 8520)
+D/BubbleRenderer: Simple: Rect(206, 2629 - 582, 2836) textBlock=true vertical=false lines=4 bounds=Rect(220, 2637 - 568, 2828)
+D/BubbleRenderer: Simple: Rect(104, 3331 - 528, 3513) textBlock=true vertical=false lines=4 bounds=Rect(120, 3338 - 512, 3506)
+D/BubbleRenderer: Simple: Rect(302, 13914 - 658, 14130) textBlock=true vertical=false lines=5 bounds=Rect(315, 13922 - 645, 14122)
+D/BubbleRenderer: Simple: Rect(167, 9698 - 635, 9816) textBlock=true vertical=false lines=2 bounds=Rect(184, 9702 - 618, 9812)
+D/BubbleRenderer: Simple: Rect(172, 14283 - 440, 14440) textBlock=true vertical=false lines=3 bounds=Rect(182, 14289 - 430, 14434)
+D/BubbleRenderer: Simple: Rect(359, 5031 - 591, 5192) textBlock=true vertical=false lines=3 bounds=Rect(368, 5037 - 582, 5186)
+D/BubbleRenderer: Simple: Rect(325, 10908 - 720, 10999) textBlock=true vertical=false lines=1 bounds=Rect(340, 10912 - 705, 10995)
+D/BubbleRenderer: Simple: Rect(408, 5851 - 629, 5922) textBlock=true vertical=false lines=1 bounds=Rect(416, 5855 - 621, 5918)
+D/BubbleRenderer: Simple: Rect(86, 1756 - 296, 1790) textBlock=true vertical=false lines=3 bounds=Rect(94, 1760 - 288, 1786)

@@ -1,0 +1,38 @@
+D/UndispatchedCoroutine: regression:asg8-16f89bd3.jpg pipeline: original path (676x952, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Probe inconclusive (best 'ja' scored 1); leaving the script open
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=0, zh=0, en=79
+D/SimplePageReader: Not one paragraph: Rect(440, 542 - 595, 581) + Rect(491, 586 - 582, 667) — type 39 vs 21, same paper: true
+D/SimplePageReader: Read 10 lettering region(s) from 25 line(s) as 'en'
+D/SimplePageReader:   region Rect(213, 5 - 301, 23): TRANSLATED
+D/SimplePageReader:   region Rect(372, 0 - 462, 26): BY KAISCANS
+D/SimplePageReader:   region Rect(232, 478 - 478, 523): KAI STAFF
+D/SimplePageReader:   region Rect(38, 525 - 306, 606): ANNOUNCE / READ AT KAISCANS.COM / FOR NEW RELEASES!
+D/SimplePageReader:   region Rect(434, 538 - 601, 585): ATRANS LATOR
+D/SimplePageReader:   region Rect(486, 580 - 586, 731): ATLAS / TYPESETTER / AYOUNK / CLEANER / AYOUNK
+D/SimplePageReader:   region Rect(49, 646 - 298, 770): SUPPORT US / DSC.GG/E7Q6ETXN8H / PAYPAL.ME/ KAISCANS / KO-FI.COM/KAISCANS
+D/SimplePageReader:   region Rect(487, 743 - 611, 935): PROOFREADER / ATLAS / RAW PROVIDER / EGR / Q.CHEEKER / HELIOS
+D/SimplePageReader:   region Rect(93, 822 - 249, 846): RECRUITMENT
+D/SimplePageReader:   region Rect(30, 863 - 310, 920): WE ARE RECRUITING! ALL / POSITIONS ARE PAID!
+D/UndispatchedCoroutine: This series reads as 'en' (256 chars); remembering it
+D/PageTranslator: Merged 5 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 8 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(372, 0 - 462, 26): best containment 63%
+D/PageTranslator: No balloon for Rect(232, 478 - 478, 523): best containment 0%
+D/PageTranslator: No balloon for Rect(38, 525 - 306, 606): best containment 22%
+D/PageTranslator: No balloon for Rect(434, 538 - 601, 585): best containment 20%
+D/PageTranslator: No balloon for Rect(486, 580 - 586, 731): best containment 13%
+D/PageTranslator: No balloon for Rect(49, 646 - 298, 770): best containment 13%
+D/PageTranslator: No balloon for Rect(487, 743 - 611, 935): best containment 6%
+D/PageTranslator: No balloon for Rect(30, 863 - 310, 920): best containment 26%
+D/PageTranslator: Grouped 10 region(s) by balloon
+D/UndispatchedCoroutine: regression:asg8-16f89bd3.jpg rendering 10/10 translated bubbles
+D/BubbleRenderer: Simple: Rect(49, 646 - 298, 770) textBlock=true vertical=false lines=4 bounds=Rect(58, 651 - 289, 765)
+D/BubbleRenderer: Simple: Rect(487, 743 - 611, 935) textBlock=true vertical=false lines=6 bounds=Rect(492, 750 - 606, 928)
+D/BubbleRenderer: Simple: Rect(38, 525 - 306, 606) textBlock=true vertical=false lines=3 bounds=Rect(48, 529 - 296, 602)
+D/BubbleRenderer: Simple: Rect(30, 863 - 310, 920) textBlock=true vertical=false lines=2 bounds=Rect(40, 867 - 300, 916)
+D/BubbleRenderer: Simple: Rect(486, 580 - 586, 731) textBlock=true vertical=false lines=5 bounds=Rect(490, 586 - 582, 725)
+D/BubbleRenderer: Simple: Rect(232, 478 - 478, 523) textBlock=true vertical=false lines=1 bounds=Rect(241, 482 - 469, 519)
+D/BubbleRenderer: Simple: Rect(434, 538 - 601, 585) textBlock=true vertical=false lines=1 bounds=Rect(440, 542 - 595, 581)
+D/BubbleRenderer: Simple: Rect(93, 822 - 249, 846) textBlock=true vertical=false lines=1 bounds=Rect(99, 826 - 243, 842)
+D/BubbleRenderer: Simple: Rect(372, 0 - 462, 26) textBlock=true vertical=false lines=1 bounds=Rect(376, 4 - 458, 22)
+D/BubbleRenderer: Simple: Rect(213, 5 - 301, 23) textBlock=true vertical=false lines=1 bounds=Rect(217, 9 - 297, 19)

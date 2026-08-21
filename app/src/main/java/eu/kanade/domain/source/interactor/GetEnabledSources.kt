@@ -1,0 +1,59 @@
+package eu.kanade.domain.source.interactor
+
+import eu.kanade.domain.source.service.SourcePreferences
+import eu.kanade.domain.ui.UiPreferences
+import eu.kanade.domain.ui.model.MediaType
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import tachiyomi.domain.source.model.Pin
+import tachiyomi.domain.source.model.Pins
+import tachiyomi.domain.source.model.Source
+import tachiyomi.domain.source.repository.SourceRepository
+import tachiyomi.source.local.isLocal
+
+class GetEnabledSources(
+    private val repository: SourceRepository,
+    private val preferences: SourcePreferences,
+    private val uiPreferences: UiPreferences,
+) {
+
+    /**
+     * Novels ride the manga stack, so both kinds arrive from the repository together; each tab
+     * keeps only its own, or Manga would list light novels among its comics.
+     */
+    private fun modeSources(): Flow<List<Source>> = combine(
+        repository.getSources(),
+        uiPreferences.activeMediaMode.changes(),
+    ) { sources, activeMode ->
+        sources.filter { it.isNovel == (activeMode == MediaType.NOVEL) || it.isLocal() }
+    }
+
+    fun subscribe(): Flow<List<Source>> {
+        return combine(
+            preferences.pinnedSources.changes(),
+            preferences.enabledLanguages.changes(),
+            preferences.disabledSources.changes(),
+            preferences.lastUsedSource.changes(),
+            modeSources(),
+        ) { pinnedSourceIds, enabledLanguages, disabledSources, lastUsedSource, sources ->
+            sources
+                // Novel sources are compiled into the app rather than installed, so the
+                // extension language filter — which the user never set for them — must not
+                // hide them. Same reasoning as the local source.
+                .filter { it.lang in enabledLanguages || it.isLocal() || it.isNovel }
+                .filterNot { it.id.toString() in disabledSources }
+                .sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
+                .flatMap {
+                    val flag = if ("${it.id}" in pinnedSourceIds) Pins.pinned else Pins.unpinned
+                    val source = it.copy(pin = flag)
+                    val toFlatten = mutableListOf(source)
+                    if (source.id == lastUsedSource) {
+                        toFlatten.add(source.copy(isUsedLast = true, pin = source.pin - Pin.Actual))
+                    }
+                    toFlatten
+                }
+        }
+            .distinctUntilChanged()
+    }
+}

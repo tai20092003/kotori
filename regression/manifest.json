@@ -1,0 +1,326 @@
+{
+ "note": "Fixture pages for the translation regression suite. Each set exposed real, since-fixed bugs; goldens lock today's behaviour.",
+ "sets": {
+  "asg8": [
+   {
+    "file": "asg8-d27f138f.jpg",
+    "w": 1280,
+    "h": 12755,
+    "kb": 1584
+   },
+   {
+    "file": "asg8-8e6b7be3.jpg",
+    "w": 1280,
+    "h": 10920,
+    "kb": 1282
+   },
+   {
+    "file": "asg8-33701eba.jpg",
+    "w": 1280,
+    "h": 8730,
+    "kb": 951
+   },
+   {
+    "file": "asg8-16f89bd3.jpg",
+    "w": 676,
+    "h": 952,
+    "kb": 81
+   },
+   {
+    "file": "asg8-e96789f9.jpg",
+    "w": 1280,
+    "h": 12530,
+    "kb": 1256
+   },
+   {
+    "file": "asg8-cba8b00a.jpg",
+    "w": 1280,
+    "h": 12780,
+    "kb": 1318
+   },
+   {
+    "file": "asg8-84b3d935.jpg",
+    "w": 1280,
+    "h": 10530,
+    "kb": 1276
+   },
+   {
+    "file": "asg8-9c9986fa.jpg",
+    "w": 1280,
+    "h": 13000,
+    "kb": 1592
+   },
+   {
+    "file": "asg8-44ac9a3b.jpg",
+    "w": 1280,
+    "h": 9255,
+    "kb": 942
+   },
+   {
+    "file": "asg8-a39e8b73.jpg",
+    "w": 1280,
+    "h": 12100,
+    "kb": 1299
+   },
+   {
+    "file": "asg8-b47e70b7.jpg",
+    "w": 1280,
+    "h": 11760,
+    "kb": 1094
+   },
+   {
+    "file": "asg8-be2c5ffa.jpg",
+    "w": 1280,
+    "h": 13000,
+    "kb": 1143
+   },
+   {
+    "file": "asg8-f23f78f9.jpg",
+    "w": 1280,
+    "h": 11350,
+    "kb": 1157
+   },
+   {
+    "file": "asg8-13e96338.jpg",
+    "w": 1280,
+    "h": 7555,
+    "kb": 936
+   },
+   {
+    "file": "asg8-b16a2e12.jpg",
+    "w": 1280,
+    "h": 8975,
+    "kb": 925
+   }
+  ],
+  "ch35": [
+   {
+    "file": "ch35-4360dbde.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1375
+   },
+   {
+    "file": "ch35-bfd7d976.jpg",
+    "w": 900,
+    "h": 1563,
+    "kb": 109
+   },
+   {
+    "file": "ch35-a28fffa5.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1280
+   },
+   {
+    "file": "ch35-ab8f7cc3.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1271
+   },
+   {
+    "file": "ch35-7c333568.jpg",
+    "w": 900,
+    "h": 1700,
+    "kb": 175
+   },
+   {
+    "file": "ch35-93ff335a.jpg",
+    "w": 900,
+    "h": 2215,
+    "kb": 155
+   },
+   {
+    "file": "ch35-d2448b25.jpg",
+    "w": 900,
+    "h": 1478,
+    "kb": 93
+   },
+   {
+    "file": "ch35-c4d49261.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1327
+   },
+   {
+    "file": "ch35-192082e0.jpg",
+    "w": 900,
+    "h": 16096,
+    "kb": 1414
+   },
+   {
+    "file": "ch35-66e7ba52.jpg",
+    "w": 900,
+    "h": 3102,
+    "kb": 255
+   },
+   {
+    "file": "ch35-16576d2b.jpg",
+    "w": 900,
+    "h": 1583,
+    "kb": 139
+   },
+   {
+    "file": "ch35-61820b2a.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1487
+   },
+   {
+    "file": "ch35-f5aff9af.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1561
+   },
+   {
+    "file": "ch35-1216589a.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1329
+   },
+   {
+    "file": "ch35-e031d952.jpg",
+    "w": 900,
+    "h": 2241,
+    "kb": 195
+   },
+   {
+    "file": "ch35-17c3a488.jpg",
+    "w": 900,
+    "h": 3565,
+    "kb": 296
+   },
+   {
+    "file": "ch35-e7db607f.jpg",
+    "w": 900,
+    "h": 16000,
+    "kb": 1235
+   }
+  ],
+  "kd53": [
+   {
+    "file": "kd53-8de6e58c.jpg",
+    "w": 800,
+    "h": 13001,
+    "kb": 835,
+    "guards": "flat fill painted over glowing narration boxes; patch wider than the caption spills onto black"
+   },
+   {
+    "file": "kd53-33ea889c.jpg",
+    "w": 800,
+    "h": 13001,
+    "kb": 953,
+    "guards": "outlined lettering neither erased nor replaced; stamped translation collides with the intact original"
+   },
+   {
+    "file": "kd53-ada33a8e.jpg",
+    "w": 800,
+    "h": 11498,
+    "kb": 715,
+    "guards": "stray word stamped on grass; free-floating caption half-erased; skill-panel lines left untranslated"
+   },
+   {
+    "file": "kd53-b6815aef.jpg",
+    "w": 800,
+    "h": 10788,
+    "kb": 842,
+    "guards": "flat black rectangle painted over artwork; patch edge cuts a bubble rim; partial erase leaves doubled text"
+   },
+   {
+    "file": "kd53-5d2f2ea7.jpg",
+    "w": 800,
+    "h": 14634,
+    "kb": 1194,
+    "guards": "original survives the erase under the stamp on grey bubbles; stray stamp on artwork; two-tone ink flattened"
+   },
+   {
+    "file": "kd53-645e31aa.jpg",
+    "w": 800,
+    "h": 12048,
+    "kb": 749,
+    "guards": "flat fill over a black-to-purple gradient bubble; untranslated bubbles beside doubled ones"
+   },
+   {
+    "file": "kd53-a5544ef9.jpg",
+    "w": 800,
+    "h": 11879,
+    "kb": 732,
+    "guards": "rectangular patch stamped over oval bubbles destroys their neon rim; white-with-glow ink flattened to dull rose; translucent bubble texture flattened"
+   },
+   {
+    "file": "kd53-99bc44fb.jpg",
+    "w": 800,
+    "h": 13459,
+    "kb": 863,
+    "guards": "erase cuts a hole through the bubble outline and the text starts outside the bubble"
+   },
+   {
+    "file": "kd53-783d728c.jpg",
+    "w": 800,
+    "h": 14475,
+    "kb": 970,
+    "guards": "red and yellow lettering re-rendered plain white; a separate right-aligned signature block absorbed into the paragraph above it"
+   }
+  ],
+  "jpraw": [
+   {
+    "file": "jpraw-99877464.jpg",
+    "w": 900,
+    "h": 1300,
+    "kb": 82,
+    "guards": "Japanese page in a library configured to an English source: every recogniser and the provider must follow the script the page is actually written in, or the whole page reports nothing to translate"
+   }
+  ],
+  "asg123": [
+   {
+    "file": "asg123-0659af12.jpg",
+    "w": 800,
+    "h": 6505,
+    "kb": 506,
+    "guards": "credit banner replaced by a zero-variance flat rectangle; white body text re-rendered salmon; a red line loses its colour entirely"
+   },
+   {
+    "file": "asg123-38fd0b1e.jpg",
+    "w": 800,
+    "h": 6350,
+    "kb": 573,
+    "guards": "whole page's text rendered as one column over faces and gutters ignoring bubble geometry; an intact glyph survives the erase; HUD text smeared instead of removed"
+   },
+   {
+    "file": "asg123-9170b52e.jpg",
+    "w": 800,
+    "h": 6655,
+    "kb": 540,
+    "guards": "both bubbles emptied and their text stamped in the gutter across the rims; one bubble left byte-identical English"
+   },
+   {
+    "file": "asg123-16e3da8b.jpg",
+    "w": 800,
+    "h": 6735,
+    "kb": 565,
+    "guards": "erase rectangle reaches 130 px past the bubble it belongs to and whitens the background and a light beam"
+   },
+   {
+    "file": "asg123-2f92c14a.jpg",
+    "w": 800,
+    "h": 6930,
+    "kb": 466,
+    "guards": "half a line left un-erased with the translation stamped over it; text overflows one bubble into the next; erase rectangle sits where no text was drawn"
+   },
+   {
+    "file": "asg123-7a73972b.jpg",
+    "w": 800,
+    "h": 5901,
+    "kb": 405,
+    "guards": "88% of a band replaced by one zero-variance black fill, erasing character art and UI; replacement lettering drawn in a muddy tint"
+   }
+  ]
+ },
+ "sets_doc": {
+  "asg8": "Apocalypse Sword God ch.8 (KaiScans, 1280w webtoon strips). Guards: ghost lettering framing translations (fixed r17-r19), blue skill panels erase-by-strip + left alignment, jagged shout bubbles, TL/N captions, credit page dense panels, edge slivers, near-black ink #0c1924 vs the title-art saturation gate.",
+  "ch35": "Chapter 35 set (900w WEBP, mixes a 16000px strip with short slices). Material the r20+ renderer revisions were tuned against; locks their current behaviour.",
+  "jpraw": "A synthetic Japanese page (bubbles over a dark panel), added 2026-08-16. English aggregators mix raw Japanese chapters into English series, and with the source language set to 'en' the Latin recogniser read nothing, so no text regions existed and the page was served untranslated with no error anywhere. Guards the script fallback end to end: detector probe, bubble OCR and the provider must all follow the page's real script.",
+  "asg123": "Apocalypse Sword God ch.123 (Raven Scans, 800w colour manhua). Added 2026-08-15 from the same audit as kd53: 39 of 98 changed bands were defective. Where kd53 covers colour manhwa, this set covers the manhua failure modes — flat zero-variance fills swallowing whole panels, text placed in the gutter between two bubbles instead of inside either, and erase rectangles decoupled from where the translation actually lands.",
+  "kd53": "Kidnapped Dragons ch.53 (Raven Scans, 800w colour manhwa). Added 2026-08-15 after a full-chapter audit found rendering defects on 46 of 129 changed bands. Colour webtoon art is what the earlier sets lack: glowing narration boxes, oval bubbles with neon rims, gradient bubble interiors and outlined lettering on grey — every one of which defeats a guard that greyscale strips never exercised."
+ }
+}

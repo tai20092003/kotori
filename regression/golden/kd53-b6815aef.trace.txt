@@ -1,0 +1,40 @@
+D/UndispatchedCoroutine: regression:kd53-b6815aef.jpg pipeline: original path (800x10788, script='not probed', style=SIMPLE, model=Regression, target=vi, stamp=r112|GEMINI|ko|vi|gemini-3.1-flash-lite|HL-Comic||simple)
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Band at 0 (800x1200) read nothing
+D/SimplePageReader: Probe inconclusive (best '' scored 0); leaving the script open
+D/SimplePageReader: Band at 0 (800x1392) read nothing
+D/SimplePageReader: Band at 4500 (800x1392) read nothing
+D/SimplePageReader: Band at 5400 (800x1392) read nothing
+D/SimplePageReader: Band at 6300 (800x1392) read nothing
+D/SimplePageReader: Band at 7200 (800x1392) read nothing
+D/SimplePageReader: Region probe over 6 region(s): ko=0, ja=1, zh=0, en=82
+D/SimplePageReader: Read 7 lettering region(s) from 18 line(s) as 'en'
+D/SimplePageReader:   region Rect(140, 1227 - 672, 1490): WITH THIS POWER, SHE / HAS ESCAPED FATES WHERE / SHE SHOULD HAVE DIED / MULTIPLE TIMES,
+D/SimplePageReader:   region Rect(189, 2793 - 800, 2946): ANDJUST LIKE HASEGAWA'S / STMMORTALITY,
+D/SimplePageReader:   region Rect(215, 3751 - 593, 4050): TISA POWER / THAT DEFIES / PROVIDENCE
+D/SimplePageReader:   region Rect(83, 4271 - 296, 4304): YOU CAN READ THE CHAPTER ON: / EN-THUNDERSCANS.COM
+D/SimplePageReader:   region Rect(251, 8645 - 548, 8801): O CREATURE / WHO DEFIES / PROVIDENCE.
+D/SimplePageReader:   region Rect(124, 9969 - 668, 10115): REMAIN IN / THAT VESSEL AND OBEY / PROVIDENCE!
+D/SimplePageReader:   region Rect(87, 10648 - 713, 10726): IDRACONIC VOICE (S:)]
+D/UndispatchedCoroutine: This series reads as 'en' (244 chars); remembering it
+D/UndispatchedCoroutine: Dropped BubbleBox(left=189, top=2793, right=800, bottom=2946, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: ANDJUST LIKE HASEGAWA'S
+D/UndispatchedCoroutine: STMMORTALITY,
+D/UndispatchedCoroutine: Dropped BubbleBox(left=215, top=3751, right=593, bottom=4050, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: TISA POWER
+D/UndispatchedCoroutine: THAT DEFIES
+D/UndispatchedCoroutine: PROVIDENCE
+D/UndispatchedCoroutine: Dropped BubbleBox(left=87, top=10648, right=713, bottom=10726, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) as an edge sliver or decoration: IDRACONIC VOICE (S:)]
+D/PageTranslator: Merged 17 overlapping balloon detection(s)
+D/UndispatchedCoroutine: Re-reading 6 balloon(s) the page pass could not read
+D/PageTranslator: No balloon for Rect(140, 1227 - 672, 1490): best containment 3%
+D/PageTranslator: No balloon for Rect(251, 8645 - 548, 8801): best containment 54%
+D/PageTranslator: Grouped 4 region(s) by balloon
+D/UndispatchedCoroutine: regression:kd53-b6815aef.jpg rendering 4/4 translated bubbles
+D/BubbleRenderer: Simple: Rect(140, 1227 - 672, 1490) textBlock=true vertical=false lines=4 bounds=Rect(160, 1237 - 652, 1480)
+D/BubbleRenderer: Simple: Rect(124, 9969 - 668, 10115) textBlock=true vertical=false lines=3 bounds=Rect(144, 9974 - 648, 10110)
+D/BubbleRenderer: Simple: Rect(251, 8645 - 548, 8801) textBlock=true vertical=false lines=3 bounds=Rect(262, 8651 - 537, 8795)
+D/BubbleRenderer: Simple: Rect(83, 4271 - 296, 4304) textBlock=true vertical=false lines=2 bounds=Rect(91, 4275 - 288, 4300)
+D/BubbleRenderer: bubble=BubbleBox(left=83, top=4271, right=296, bottom=4304, confidence=0.15, isTextBlock=true, isFallbackTextBlock=false) ghost gate: erased 448 surviving px of original lettering
