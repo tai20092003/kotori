@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-16T06:40:14Z",
+  "updated": "2026-11-16T22:13:01Z",
   "sources": [
     {
       "key": "animehay",
@@ -41,6 +41,7 @@
         "https://bit.ly/animevietsubtv"
       ],
       "domains": [
+        "animevietsub.bid",
         "animevietsub.best",
         "animevietsub.news",
         "animevietsub.sale",
